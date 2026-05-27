@@ -384,20 +384,20 @@ List<Answer>findByQuestionId(LongquestionId);
 
 ## 12. Use Case Diagram
 
-![image.png](image%201.png)
+![image.png](diagrams/image%201.png)
 
 ## 13. Sequence Diagrams
 
-![image.png](image%202.png)
+![image.png](diagrams/image%202.png)
 
 ## 14. Component Diagram
 
-![image.png](image%203.png)
+![image.png](diagrams/image%203.png)
 
 ## 15. Deployment Diagram
 
-![image.png](image%204.png)
+![image.png](diagrams/image%204.png)
 
 ## 16. Activity Diagram
 
-![image.png](image%205.png)
+![image.png](diagrams/image%205.png)
